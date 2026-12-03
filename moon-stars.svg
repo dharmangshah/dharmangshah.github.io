@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Crescent moon over distant hills">
+  <defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#243d69"/><stop offset="1" stop-color="#091326"/></linearGradient><radialGradient id="glow"><stop stop-color="#f7edc8" stop-opacity=".32"/><stop offset="1" stop-color="#f7edc8" stop-opacity="0"/></radialGradient></defs>
+  <rect width="900" height="560" rx="28" fill="url(#night)"/><circle cx="676" cy="169" r="145" fill="url(#glow)"/><circle cx="676" cy="169" r="64" fill="#f7edc8"/><circle cx="704" cy="144" r="64" fill="#243d69"/>
+  <g fill="#fff" opacity=".9"><circle cx="100" cy="102" r="3"/><circle cx="220" cy="188" r="2"/><circle cx="370" cy="82" r="3"/><circle cx="505" cy="228" r="2"/><circle cx="787" cy="300" r="3"/><circle cx="142" cy="322" r="2"/><circle cx="570" cy="94" r="2"/><circle cx="310" cy="282" r="2"/><circle cx="830" cy="91" r="2"/></g>
+  <path d="M0 430 Q145 332 285 434 T575 412 T900 418 V560 H0Z" fill="#10243c"/><path d="M0 480 Q175 407 346 492 T672 463 T900 485 V560 H0Z" fill="#071326"/>
+</svg>
